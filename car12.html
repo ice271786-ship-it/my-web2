@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RR Phantom - Elite Auto</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Elite Auto</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#inventory">Inventory</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="car-detail">
+        <a href="index.html" class="btn-back">← Back to Inventory</a>
+        
+        <div class="car-detail-header">
+            <h1>Lamborghini Urus </h1>
+            <p class="price">$225,000</p>
+            <div class="car-stats">
+                <span class="stat"><i class="fas fa-tachometer-alt"></i> 6 miles</span>
+                <span class="stat"><i class="fas fa-calendar"></i> 2024</span>
+                <span class="stat"><i class="fas fa-crown"></i> RWD</span>
+            </div>
+        </div>
+
+        <div class="car-detail-main">
+            <img src="./assets/car12.jpg" alt="Nissan GT-R R35" class="detail-image">
+            
+            <div class="detail-info">
+                <h3>Key Specifications</h3>
+                <ul class="spec-list">
+                    <li><strong>Engine:</strong> 6.75L Twin-Turbo V12</li>
+                    <li><strong>Horsepower:</strong> 563 hp @ 5000 rpm</li>
+                    <li><strong>0-60 MPH:</strong> 5.1 seconds</li>
+                    <li><strong>Top Speed:</strong> 155 mph (limited)</li>
+                    <li><strong>Transmission:</strong> 8-Speed Automatic</li>
+                    <li><strong>Drivetrain:</strong> Rear-Wheel Drive</li>
+                    <li><strong>Wheelbase:</strong> Extended (LWB)</li>
+                </ul>
+
+                <div class="detail-features">
+                    <h4>Bespoke Luxury Features</h4>
+                    <ul class="feature-list">
+                        <li>✓ Starlight Headliner (1,500 LEDs)</li>
+                        <li>✓ Rear Picnic Seats w/ Tables</li>
+                        <li>✓ Bespoke Audio (18 Speakers)</li>
+                        <li>✓ Rear Privacy Suite</li>
+                        <li>✓ Lambswool Floor Mats</li>
+                        <li>✓ Illuminated Pantheon Grille</li>
+                        <li>✓ Rear Theater Configuration</li>
+                        <li>✓ Magic Carpet Suspension</li>
+                    </ul>
+                </div>
+
+                <div class="quick-actions">
+                    <button class="action-btn primary" onclick="scheduleTestDrive()">
+                        <i class="fas fa-car"></i> Schedule Test Drive
+                    </button>
+                    <button class="action-btn secondary" onclick="contactSales()">
+                        <i class="fas fa-phone"></i> Call Sales
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Schedule Test Drive Modal -->
+        <div id="testDriveModal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal()">&times;</span>
+                <h2><i class="fas fa-car-side"></i> Schedule Test Drive</h2>
+                <p class="modal-car-name">Nissan GT-R R35</p>
+                
+                <form id="testDriveForm" class="test-drive-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Name *</label>
+                            <input type="text" id="tdName" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone *</label>
+                            <input type="tel" id="tdPhone" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Preferred Date *</label>
+                            <input type="date" id="tdDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Preferred Time</label>
+                            <select id="tdTime">
+                                <option value="">Select time...</option>
+                                <option value="09:00">9:00 AM</option>
+                                <option value="10:00">10:00 AM</option>
+                                <option value="11:00">11:00 AM</option>
+                                <option value="14:00">2:00 PM</option>
+                                <option value="15:00">3:00 PM</option>
+                                <option value="16:00">4:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Additional Notes</label>
+                        <textarea id="tdNotes" rows="3" placeholder="Rear theater or privacy suite preference?"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-check"></i> Book Test Drive
+                    </button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Inline functions (backup for script.js)
+        function scheduleTestDrive() {
+            document.getElementById('testDriveModal').style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('testDriveModal').style.display = 'none';
+        }
+
+        function contactSales() {
+            window.location.href = 'tel:+14155550123';
+        }
+
+        // Test drive form
+        document.getElementById('testDriveForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const submitBtn = this.querySelector('.submit-btn');
+            const originalText = submitBtn.innerHTML;
+            
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Scheduling...';
+            submitBtn.disabled = true;
+            
+            setTimeout(() => {
+                alert('👑 Rolls-Royce Phantom test drive confirmed!\n\nUltimate luxury awaits. Call within 1 hour.');
+                closeModal();
+                this.reset();
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+            }, 2000);
+        });
+
+        // Close modal outside click
+        window.onclick = function(event) {
+            const modal = document.getElementById('testDriveModal');
+            if (event.target === modal) closeModal();
+        }
+
+        // Min date tomorrow
+        document.getElementById('tdDate').min = new Date(new Date().getTime() + 24*60*60*1000).toISOString().split('T')[0];
+    </script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Auto Dealership</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Elite Auto</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#inventory">Inventory</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO WITH IMAGES BEHIND TEXT -->
+        <section id="hero">
+            <div class="hero-slideshow">
+                <div class="hero-slide active" style="background-image: url('assetss/car1.jpeg')"></div>
+                <div class="hero-slide" style="background-image: url('assetss/car2.jpeg')"></div>
+                <div class="hero-slide" style="background-image: url('assetss/car3.jpeg')"></div>
+                <div class="hero-slide" style="background-image: url('assetss/car4.jpeg')"></div>
+            </div>
+            
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Premium Vehicles Await</h1>
+                <p>Discover your dream car today</p>
+                <a href="#inventory" class="cta-button">Browse Inventory</a>
+            </div>
+        </section>
+
+        <!-- FEATURED VEHICLES -->
+        <section id="inventory" class="inventory">
+            <h2>Featured Vehicles</h2>
+            <div class="cars-grid">
+                <div class="car-card" onclick="window.location.href='car1.html'">
+                    <img src="assets/car1.jpeg" alt="Tesla Model S" loading="lazy">
+                    <div class="car-info">
+                        <h3>Tesla Model S Plaid</h3>
+                        <p class="price">$89,990</p>
+                        <p class="year-mileage">2024 | 5 miles</p>
+                        <button class="view-details">View Details</button>
+                    </div>
+                </div>
+                <div class="car-card" onclick="window.location.href='car2.html'">
+                    <img src="assets/car2.jpeg" alt="BMW M3" loading="lazy">
+                    <div class="car-info">
+                        <h3>BMW M3 Competition</h3>
+                        <p class="price">$85,300</p>
+                        <p class="year-mileage">2024 | 12 miles</p>
+                        <button class="view-details">View Details</button>
+                    </div>
+                </div>
+                <div class="car-card" onclick="window.location.href='car3.html'">
+                    <img src="assets/car3.jpeg" alt="Porsche 911" loading="lazy">
+                    <div class="car-info">
+                        <h3>Porsche 911 Turbo S</h3>
+                        <p class="price">$210,000</p>
+                        <p class="year-mileage">2024 | 8 miles</p>
+                        <button class="view-details">View Details</button>
+                    </div>
+                </div>
+                <div class="car-card" onclick="window.location.href='car4.html'">
+                    <img src="assets/car4.jpeg" alt="Mercedes S-Class" loading="lazy">
+                    <div class="car-info">
+                        <h3>Mercedes S-Class S580</h3>
+                        <p class="price">$118,950</p>
+                        <p class="year-mileage">2024 | 3 miles</p>
+                        <button class="view-details">View Details</button>
+                    </div>
+                </div>
+                <div class="car-card" onclick="window.location.href='car5.html'">
+                    <img src="assets/car5.jpeg" alt="Lamborghini Huracan" loading="lazy">
+                    <div class="car-info">
+                        <h3>Lamborghini Huracan</h3>
+                        <p class="price">$250,000</p>
+                        <p class="year-mileage">2024 |  miles</p>
+                        <button class="view-details">View Details</button>
+                    </div>
+                </div>
+                <div class="car-card" onclick="window.location.href='car6.html'">
+                    <img src="assets/car6.jpeg" alt="Lamborghini Huracan" loading="lazy">
+                    <div class="car-info">
+                        <h3>Ferrari SF-90</h3>
+                        <p class="price">$525,000</p>
+                        <p class="year-mileage">2024 | 12 miles</p>
+                        <button class="view-details">View Details</button>
+                    </div>
+                </div>
+                <div class="car-card" onclick="window.location.href='car7.html'">
+                    <img src="assets/car7.jpeg" alt="Lamborghini Huracan" loading="lazy">
+                    <div class="car-info">
+                        <h3>RollSRoyce Phantom</h3>
+                        <p class="price">$525,000</p>
+                        <p class="year-mileage">2024 | 6 miles</p>
+                        <button class="view-details">View Details</button>
+                    </div>
+                </div>
+                <div class="car-card" onclick="window.location.href='car8.html'">
+                    <img src="assets/car8.jpg" alt="Lamborghini Huracan" loading="lazy">
+                    <div class="car-info">
+                        <h3>Audi R8</h3>
+                        <p class="price">$150,000</p>
+                        <p class="year-mileage">2024 | 6 miles</p>
+                        <button class="view-details">View Details</button>
+                    </div>
+                </div>
+                <div class="car-card" onclick="window.location.href='car9.html'">
+                    <img src="assets/car9.jpg" alt="Lamborghini Huracan" loading="lazy">
+                    <div class="car-info">
+                        <h3>Porsche Taycan</h3>
+                        <p class="price">$170,000</p>
+                        <p class="year-mileage">2024 | 6 miles</p>
+                        <button class="view-details">View Details</button>
+                    </div>
+                </div>
+                <div class="car-card" onclick="window.location.href='car10.html'">
+                    <img src="assets/car10.jpg" alt="Lamborghini Huracan" loading="lazy">
+                    <div class="car-info">
+                        <h3>Nissan GT-R R35</h3>
+                        <p class="price">$210,000</p>
+                        <p class="year-mileage">2024 | 6 miles</p>
+                        <button class="view-details">View Details</button>
+                    </div>
+                </div>
+                <div class="car-card" onclick="window.location.href='car11.html'">
+                    <img src="assets/car11.jpg" alt="Lamborghini Huracan" loading="lazy">
+                    <div class="car-info">
+                        <h3>Mazda Rx7</h3>
+                        <p class="price">$70,000</p>
+                        <p class="year-mileage">2024 | 6 miles</p>
+                        <button class="view-details">View Details</button>
+                    </div>
+                </div>
+                <div class="car-card" onclick="window.location.href='car12.html'">
+                    <img src="assets/car12.jpg" alt="Lamborghini Huracan" loading="lazy">
+                    <div class="car-info">
+                        <h3>Lamborghini Urus</h3>
+                        <p class="price">$225,000</p>
+                        <p class="year-mileage">2024 | 6 miles</p>
+                        <button class="view-details">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATS (BELOW CARS) -->
+        <section id="stats" class="stats-section">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 3rem; color: white;">Why Choose Elite Auto?</h2>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="150">0</div>
+                        <div class="stat-label">Premium Cars Sold</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="1200">0</div>
+                        <div class="stat-label">Happy Customers</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="50">0</div>
+                        <div class="stat-label">Expert Staff</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="24">0</div>
+                        <div class="stat-label">24/7 Service</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Elite Auto Dealership. All rights reserved. | <a href="contact.html">Contact Us</a></p>
+    </footer>
+</body>
+</html>
